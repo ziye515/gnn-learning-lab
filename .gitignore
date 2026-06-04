@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+.venv-pytorch/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+.jupyter-logs/
+
+# Data and large outputs
+data/
+checkpoints/
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Local result images can be regenerated
+**/results/*.png
+**/results_triples_smoke/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log

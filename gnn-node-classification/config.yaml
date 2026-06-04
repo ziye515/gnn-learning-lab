@@ -1,0 +1,17 @@
+dataset:
+  name: Cora
+  root: ../data/pyg
+
+training:
+  epochs: 200
+  lr: 0.01
+  weight_decay: 0.0005
+  hidden_dim: 64
+  dropout: 0.5
+  seed: 42
+  patience: 50
+
+models:
+  gat:
+    heads: 8
+    output_heads: 1

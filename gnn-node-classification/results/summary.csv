@@ -1,0 +1,5 @@
+﻿model,best_epoch,best_val_acc,test_acc_at_best_val,hidden_dim,dropout,lr,weight_decay
+gat,24,0.814,0.835,64,0.5,0.01,0.0005
+gcn,54,0.81,0.829,64,0.5,0.01,0.0005
+mlp,30,0.616,0.58,64,0.5,0.01,0.0005
+sage,91,0.8,0.813,64,0.5,0.01,0.0005
